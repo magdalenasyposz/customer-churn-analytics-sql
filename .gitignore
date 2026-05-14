@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment & secrets
+.env
+.env.*
+config.local.py
+*_local.py
+credentials.json
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQL Server
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Logs & reports
+*.log
+reports/
+output/
+
+# Data files (keep sample generator, not generated data)
+data/*.csv
+data/*.xlsx
+data/generated/

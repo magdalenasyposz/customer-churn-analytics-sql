@@ -1,0 +1,12 @@
+# Normalize line endings
+* text=auto
+*.sql text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.bak binary
+*.mdf binary
+*.ldf binary
